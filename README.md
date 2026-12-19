@@ -66,10 +66,15 @@ linter:
 | Either | When calling API from repository we can use either package. In business logic classes using try catch is not advised|
 
 ### VS Code Extensions
-1. Dart Data Class Generator by Ricardo Emerson
-2. Flutter Riverpod Snippets by Robert Brunhage
-3. Freezed by Blaxou
-4. Image Preview by Kiss Tamás
-5. DotENV by mkiestead
-6. Error Lens by Alexander
-7. YAML by Red Hat
+1. Dart
+2. Flutter
+3. Dart Data Class Generator by Ricardo Emerson
+4. Flutter Riverpod Snippets by Robert Brunhage
+5. Freezed by Blaxou
+6. Image Preview by Kiss Tamás
+7. DotENV by mkiestead
+8. Error Lens by Alexander
+9. YAML by Red Hat
+10. Dart-import
+11. Pubspec assist
+12. vscode-icons
