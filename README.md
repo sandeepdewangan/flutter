@@ -16,18 +16,44 @@
 # Important Configuration
 `analysis_options.yaml`
 ```xml
+include: package:flutter_lints/flutter.yaml
+
+plugins:
+  riverpod_lint: ^3.2.0
+
 analyzer:
-  plugins:
-    - custom_lint
+  errors:
+    invalid_annotation_target: ignore
   exclude:
+    - build/**
+    - android/**
+    - ios/**
+    - web/**
+    - windows/**
+    - macos/**
+    - linux/**
+    - .dart_tool/**
+    - lib/generated_plugin_registrant.dart
+    - test/**.mocks.dart
     - "**/*.g.dart"
+    - "**.config.dart"
+    - "**/*.freezed.dart"
 
 formatter:
   trailing_commas: preserve
 
 linter:
   rules:
+    avoid_print: false
+    no_leading_underscores_for_local_identifiers: false
+    omit_local_variable_types: false
     prefer_const_constructors: true
+    prefer_const_constructors_in_immutables: true
+    prefer_final_fields: true
+    prefer_final_in_for_each: true
+    prefer_relative_imports: true
+    sort_constructors_first: true
+    unawaited_futures: true
 ```
 ### Packages
 
