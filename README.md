@@ -18,6 +18,7 @@
 ```xml
 include: package:flutter_lints/flutter.yaml
 
+# Always install the latest version
 plugins:
   riverpod_lint: ^3.2.0
 
@@ -59,6 +60,16 @@ linter:
 
 | Package Name  | Description |
 | ------------- | ------------- |
-| freezed_annotation & dev: freezed  | For creating models |
+| Equatable | To use equatable with Data Class Generator, go to setting of data class generator and select "use equatable" |
 | json_annotation & dev:json_serializable  | For models to create fromJson() |
+| dev:build_runner  | Code generator Use: dart run build_runner build or watch |
+| Either | When calling API from repository we can use either package. In business logic classes using try catch is not advised|
 
+### VS Code Extensions
+1. Dart Data Class Generator by Ricardo Emerson
+2. Flutter Riverpod Snippets by Robert Brunhage
+3. Freezed by Blaxou
+4. Image Preview by Kiss Tamás
+5. DotENV by mkiestead
+6. Error Lens by Alexander
+7. YAML by Red Hat
